@@ -1,3 +1,5 @@
+[![SkillHub](https://img.shields.io/badge/SkillHub-69%2B%20Downloads-orange?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/unlimited-ocr-skill) [![TRACE](https://img.shields.io/badge/TRACE%20Score-4.0%20%2F%205.0-brightgreen?style=flat-square)](https://skillhub.cn/skills/user_7e6ec712/unlimited-ocr-skill) — **[👉 在 SkillHub 一键安装本 Skill](https://skillhub.cn/skills/user_7e6ec712/unlimited-ocr-skill)**
+
 # unlimited-ocr-skill
 
 > 百度 Unlimited-OCR（3B 参数）的 OpenCode skill — 本地 NVIDIA GPU 或远程 SGLang 部署，一键 OCR 图片和 PDF。
